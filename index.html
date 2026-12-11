@@ -31,7 +31,7 @@
  <li><b>Hibakeresési adatok:</b> az alkalmazás működési naplója, a telefon típusa és egy véletlenszerű, csak ebben az alkalmazásban használt eszközazonosító.</li>
  <li><b>Hibajelentés:</b> ha a felhasználó beküld egyet, az alkalmazás saját képernyőjéről készült kép és egy rövid hangüzenet.</li>
  <li><b>Távoli hibakeresés:</b> csak ha a felhasználó a beállításokban kifejezetten engedélyezi. Ilyenkor a fejlesztő képernyőképet és naplót kérhet az alkalmazásról, módosíthatja a beállításait, és az alkalmazásban lépéseket végezhet el (például diktálást indíthat, bejegyzést javíthat). Más alkalmazásokhoz, fényképekhez, üzenetekhez nem fér hozzá. Amíg be van kapcsolva, értesítés jelzi, és bármikor kikapcsolható.</li>
- <li><b>Közvetlen hibakereső kapcsolat:</b> külön, csak külön megerősítéssel kapcsolható be, a fejlesztő kérésére. Ilyenkor a fejlesztő gépe a telefon nagy részéhez hozzáférhet hibakeresés céljából. Értesítés jelzi, és 1 óra után magától kikapcsol.</li>
+ <li><b>Eszközdiagnosztika:</b> egy technikai összefoglaló, amelyet az alkalmazás maga állít össze a hibák felderítéséhez: az alkalmazás utolsó (legfeljebb kb. 10) leállásának oka, ideje és rendszerleírása; az akkumulátorkímélés és a háttérkorlátozás állapota; hogy a mikrofon- és az értesítési engedély meg van-e adva; az alkalmazás verziója, telepítési forrása, első telepítésének és utolsó frissítésének ideje; a szabad tárhely; az Android-verzió és a telefon típusa; a hálózat és a szerverkapcsolat állapota; valamint az alkalmazás teljes, a telefonon tárolt működési naplója: mi történt, mit csinált az alkalmazás, mire koppintott a felhasználó, benne a diktált szöveg feldolgozása (a felismert szöveg és a nevek) is. Hangfelvétel és titok (kulcs, jelszó, token) nem kerül bele. Tömörítve küldjük. A hibajelentéshez mindig csatoljuk, és a beállításokban a „Diagnosztika küldése” sorral is elküldhető. A fejlesztő is kérheti: ha a távoli hibakeresés engedélyezve van, magától megy; ha nincs, értesítés kérdez rá, és csak a felhasználó jóváhagyása („Küldés”) után küldi el. Titkosított csatornán, közvetlenül a fejlesztő saját szerverére kerül, harmadik félnek nem adjuk át.</li>
 </ul>
 <p>Az alkalmazás nem fér hozzá a névjegyekhez, a fényképekhez, a helyadatokhoz és más alkalmazások adataihoz. Nem jelenít meg hirdetést, nem követi a felhasználót, és adatot nem ad el.</p>
 
@@ -51,6 +51,7 @@
  <li><b>Munkanapló:</b> amíg a munkaidő-nyilvántartáshoz szükséges.</li>
  <li><b>A szerver hibakeresési naplója és a diktálások hangfelvételei:</b> 60 nap, utána automatikusan törlődnek.</li>
  <li><b>Beküldött hibajelentések</b> (képernyőkép, hangüzenet): 120 nap, utána automatikusan törlődnek.</li>
+ <li><b>Eszközdiagnosztika:</b> 120 nap, utána automatikusan törlődik.</li>
  <li><b>A telefonon</b> a hangfelvétel a feldolgozás után törlődik.</li>
 </ul>
 
@@ -80,7 +81,7 @@
  <li><b>Diagnostics:</b> the app's operation log, the phone model and a random device identifier used only within this app.</li>
  <li><b>Bug reports:</b> if the user sends one, a screenshot of the app's own screen and a short voice note.</li>
  <li><b>Remote troubleshooting:</b> only if the user explicitly enables it in the settings. The developer can then request screenshots and logs of the app, change its settings and perform steps in the app (for example start a dictation or correct an entry). It has no access to other apps, photos or messages. While enabled, a notification shows it, and it can be turned off at any time.</li>
- <li><b>Direct debugging connection:</b> a separate option, enabled only with its own confirmation, at the developer's request. The developer's computer can then access much of the phone for troubleshooting. A notification shows it, and it turns off automatically after 1 hour.</li>
+ <li><b>Device diagnostics:</b> a technical summary the app compiles itself to help track down problems: the reason, time and system description of the app's last (up to about 10) exits; the state of battery optimisation and background restrictions; whether the microphone and notification permissions are granted; the app version, install source, first install and last update time; free storage; the Android version and phone model; network and server connection status; and the app's full operation log stored on the phone: what happened, what the app did and what the user tapped, including the processing of dictated text (the recognised text and names). No voice recordings and no secrets (keys, passwords, tokens) are included. It is sent compressed. It is always attached to bug reports and can also be sent from the settings with "Send diagnostics" ("Diagnosztika küldése"). The developer can also request it: if remote troubleshooting is enabled, it is sent automatically; if not, a notification asks first, and it is sent only after the user approves ("Send"). It goes over an encrypted connection directly to the developer's own server and is not shared with third parties.</li>
 </ul>
 <p>The app does not access contacts, photos, location or data of other apps. It shows no ads, does not track users and does not sell data.</p>
 
@@ -100,6 +101,7 @@
  <li><b>Work log:</b> as long as needed for work-time records.</li>
  <li><b>Server diagnostic log and dictation recordings:</b> 60 days, then deleted automatically.</li>
  <li><b>Submitted bug reports</b> (screenshot, voice note): 120 days, then deleted automatically.</li>
+ <li><b>Device diagnostics:</b> 120 days, then deleted automatically.</li>
  <li><b>On the phone</b>, a recording is deleted after it has been processed.</li>
 </ul>
 
